@@ -1,6 +1,8 @@
 {% extends 'todo/base.html' %}
 {% load static %}
-
+{% block title %}
+    <title>Trang chủ | iLeandToDo</title>
+{% endblock %}
 {% block main-content %}
     <div class="sidebar bg-light">
         <ul class="nav nav-pills flex-column mb-auto">
@@ -39,10 +41,12 @@
                 </div>
             </div>
             <div class="list-container-board">
+                <a href="{% url 'YourBoard' %}" class="text-decoration-none text-dark">
                 <div class="container-board">
                     <img src="{% static 'todo/images/My dreams.jpg' %}" alt="">
                     <p>Your board's name</p>
                 </div>
+                    </a>
                 <div class="container-board">
 
                 </div>

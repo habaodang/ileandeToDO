@@ -1,0 +1,45 @@
+{% extends 'todo/base.html' %}
+{% load static %}
+{% block title %}
+
+{% endblock %}
+{% block main-content %}
+    <div class="contain-todo">
+        <div class="navbar-todo">
+            <h3>Tên không gian làm việc</h3>
+            <button><img src="" alt="">Nút</button>
+            <div class="contain-navar-todo-tool">
+                <div class="accout"></div>
+                <button><img src="" alt="">Chía sẻ</button>
+                <button><img src="{% static 'app/images/more.png' %}" alt=""></button>
+            </div>
+        </div>
+{#        <div class="contain-content-todo ">#}
+{#            <div class="list-todo-card " style="width: 300px;height: auto">#}
+{#                <div class="header-todo-card">#}
+{#                    <h5>Tiêu đề</h5>#}
+{#                    <button><img src="{% static 'app/images/more.png' %}" alt="" height="20"></button>#}
+{#                </div>#}
+{#                <div class="contain-todo-content">#}
+{#                    <div class="task-card">Cong viec</div>#}
+{#                    <div class="task-card">Cong viec</div>#}
+{#                    <div class="task-card">Cong viec Ghép luồng kết quả VNPay. Khi App VNPay mở lên -> Bấm trừ tiền ảo#}
+{#                        -> VNPay trả tin nhắn thành công về App Hoa -> Tự động nhét dữ liệu Giỏ hàng thành 1 Đơn hàng#}
+{#                        (bảng Order) đưa lên Firebase lưu.#}
+{#                    </div>#}
+{#                    <div class="task-card">Cong viec</div>#}
+{#                </div>#}
+{#                <div class="btn-todo-addtag"></div>#}
+{#                <button class="btn-icon  ">#}
+{#                    <img src="{% static 'app/images/add.png' %}" alt="" height="20">#}
+{#                    Thêm thẻ#}
+{#                </button>#}
+{#            </div>#}
+{##}
+{#            <button class="btn-add-todo ">#}
+{#                <img src="{% static 'app/images/add.png' %}" alt="" height="20">#}
+{#                Thêm danh sách khác#}
+{#            </button>#}
+{#        </div>#}
+    </div>
+{% endblock %}
