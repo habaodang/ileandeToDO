@@ -1,10 +1,57 @@
 .header-board {
-    background-color: yellow;
     height: 70px;
     width: 100%;
     position: fixed;
     top: 75px;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 30px;
+    align-items: center;
+    box-sizing: border-box;
+    background-color: rgb(33 110 86);
 }
+
+.header-board .left-header-board{
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    font-size: 21px;
+    height: 100%;
+}
+
+.header-board .right-header-board{
+    display: flex;
+    height: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.header-board .right-header-board .member-board{
+    display: flex;
+}
+
+.right-header-board .member-board img{
+    height: 50px;
+}
+
+.right-header-board .btn-share{
+    height: 40px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 20px;
+    background-color: #d6d6d6;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.right-header-board .btn-share p{
+    margin: 0; /* Đảm bảo không có margin ảnh hưởng đến việc căn giữa */
+    flex-grow: 1; /* Đảm bảo thẻ p chiếm không gian còn lại giữa các phần tử */
+}
+/*------------------------list card -----------*/
+
 
 .container-list-card {
     display: flex;

@@ -11,4 +11,13 @@ body {
     flex-direction: column;
     margin: 0;
     overflow-x: hidden;
+    /*background: linear-gradient(rgb(53, 155, 131), rgb(87, 189, 194));*/
+}
+
+.navbar-base, .footer-base{
+    background-color: rgb(20 85 58);
+}
+
+.btn-add-base{
+    background-color: rgba(53, 155, 131, 0.5);
 }

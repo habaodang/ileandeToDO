@@ -6,7 +6,22 @@
 {% endblock %}
 
 {% block main-content %}
-    <div class="header-board"></div>
+    <div class="header-board">
+        <div class="left-header-board">
+            <div class="name-board text-white">Name board</div>
+        </div>
+        <div class="right-header-board">
+            <div class="member-board">
+                <img src="{% static 'todo/images/ileande-logo.png' %}" alt="" >
+            </div>
+            <a href="" class="btn-share text-decoration-none text-reset">
+                <img class="me-2" src="{% static 'todo/images/share.png' %}" alt="" height="20">
+                <p>Chia sẻ</p>
+            </a>
+        </div>
+    </div>
+
+
     <div class="container-list-card">
         <div class="list-card">
             <div class="title-list-card ">

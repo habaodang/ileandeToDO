@@ -23,7 +23,7 @@
     <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
 </head>
 <body>
-  <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top border-bottom">
+  <nav class="navbar-base navbar navbar-expand-lg navbar-light fixed-top ">
         <div class="container-fluid">
             <a class="navbar-brand" href="#">
                 <img src="{% static 'todo/images/ileande-logo.png' %}" alt="" height="50">
@@ -36,32 +36,31 @@
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
                 <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                     <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="#">
+                        <a class="nav-link text-white active" aria-current="page" href="#">
                             <img src="" alt="">
                             Trang chủ
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#">Lịch</a>
+                        <a class="nav-link text-white" href="#">Lịch</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#">Báo cáo</a>
+                        <a class="nav-link text-white" href="#">Báo cáo</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#">Thông báo</a>
+                        <a class="nav-link text-white" href="#">Thông báo</a>
                     </li>
 
                 </ul>
                 <form class="d-flex w-50  justify-content-center">
                     <input class="form-control me-2 w-75" type="search" placeholder="Tìm kiếm" aria-label="Search">
-                    <button class="btn-primary btn-icon " style="width: 150px;border-radius: 5px;">
-                        <img class="me-2" src="{% static 'todo/images/add.png' %}" alt="" height="20">
+                    <button class="btn-add-base btn text-white" style="width: 150px;border-radius: 5px;">
                         Tạo mới
                     </button>
                 </form>
                 <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
                     <li class="nav-item">
-                        <a class="nav-link active " aria-current="page" href="#">Đăng nhập</a>
+                        <a class="nav-link text-white active " aria-current="page" href="#">Đăng nhập</a>
                     </li>
                 </ul>
             </div>
@@ -71,7 +70,7 @@
     </nav>
         {% block main-content %}
         {% endblock main-content %}
-    <footer class="container--fluid text-center fixed-bottom bg-light p-2 mt-5 ">
+    <footer class="container--fluid text-center text-white fixed-bottom p-2 mt-5 footer-base">
         @copyright - iLeande, 2026
     </footer>
 </body>

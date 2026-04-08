@@ -5,6 +5,7 @@
     height: 100%;
      padding: 20px;
     box-sizing: border-box;
+    border-right: 1px solid black ;
 }
 
 .container-main-board {
