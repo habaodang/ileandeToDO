@@ -1,10 +1,20 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
-<h1>Hello xin chao</h1>
-</body>
-</html>
+{% extends 'todo/base.html' %}
+{% load static %}
+
+{% block main-content %}
+    <div class=" d-fl container-main-board">
+        <div class="main-board">
+            <div class="d-flex justify-content-center">
+                <div>
+                    <h1>Bảng dự án công việc</h1>
+                    <p>Sắp xếp công việc và nâng cao năng suất làm việc</p>
+                </div>
+            </div>
+            <div class="d-flex justify-content-center">
+{#                {% include 'app/list_task.html' %}#}
+{#                {% include 'app/list_task.html' %}#}
+{#                {% include 'app/list_task.html' %}#}
+            </div>
+        </div>
+    </div>
+{% endblock %}
