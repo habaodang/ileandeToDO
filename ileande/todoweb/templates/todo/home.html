@@ -2,7 +2,35 @@
 {% load static %}
 
 {% block main-content %}
-    <div class=" d-fl container-main-board">
+    <div class="sidebar bg-success">
+        <ul class="nav nav-pills flex-column mb-auto">
+            <li class="nav-item">
+                <a href="#" class="nav-link active">
+                    🏠 Trang chủ
+                </a>
+            </li>
+            <li>
+                <a href="#" class="nav-link link-dark">
+                    🗓️ Lịch
+                </a>
+            </li>
+            <li>
+                <a href="#" class="nav-link link-dark">
+                    📊 Báo cáo
+                </a>
+            </li>
+            <li>
+                <a href="#" class="nav-link link-dark">
+                    🔔 Thông báo
+                </a>
+            </li>
+        </ul>
+        <hr>
+        <p>
+            Các không gian làm việc
+        </p>
+    </div>
+    <div class="container-main-board">
         <div class="main-board">
             <div class="d-flex justify-content-center">
                 <div>
@@ -11,9 +39,9 @@
                 </div>
             </div>
             <div class="d-flex justify-content-center">
-{#                {% include 'app/list_task.html' %}#}
-{#                {% include 'app/list_task.html' %}#}
-{#                {% include 'app/list_task.html' %}#}
+                {#                {% include 'app/list_task.html' %}#}
+                {#                {% include 'app/list_task.html' %}#}
+                {#                {% include 'app/list_task.html' %}#}
             </div>
         </div>
     </div>
