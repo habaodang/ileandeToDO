@@ -1,0 +1,104 @@
+.header-board {
+    background-color: yellow;
+    height: 70px;
+    width: 100%;
+    position: fixed;
+    top: 75px;
+}
+
+.container-list-card {
+    display: flex;
+     flex-wrap: nowrap;
+    margin-top: 145px;
+    margin-bottom: 40px;
+    overflow-y: hidden;
+    overflow-x: scroll;
+    height: calc(100vh - 145px);
+     width: 100%;
+    padding-bottom: 10px;
+}
+
+.list-card {
+    background-color: rgb(241 242 244);
+    display: flex;
+    flex-direction: column;
+    max-height: 85%; /* Giới hạn chiều cao */
+    width: 280px;
+    min-width: 280px;
+    flex-shrink: 0;
+    border-radius: 15px;
+    margin: 20px;
+    overflow-y: hidden;
+    overflow-x: hidden;
+}
+
+.list-card .title-list-card {
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.list-card .title-list-card p {
+    margin: 0; /* Đảm bảo không có margin ảnh hưởng đến việc căn giữa */
+    flex-grow: 1; /* Đảm bảo thẻ p chiếm không gian còn lại giữa các phần tử */
+    font-weight: bold;
+}
+
+.list-card .container-child-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%; /* Đảm bảo container chiếm toàn bộ chiều cao còn lại */
+    overflow-x: auto;
+    scroll-behavior: smooth;
+}
+
+.list-card .container-child-card .child-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
+    margin: 10px 0;
+
+
+}
+
+.list-card .child-card .card {
+    background-color: #fff;
+    border-radius: 10px;
+    width: 95%;
+    padding: 10px;
+    box-sizing: border-box;
+    white-space: normal;
+}
+
+.container-list-card::-webkit-scrollbar {
+    height: 10px;
+}
+
+.container-list-card::-webkit-scrollbar-track {
+    background: #ccc;
+}
+
+.container-list-card::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+.btn-card {
+    width: 100%;
+    height: 50px;
+    margin: 10px 0; /* Giảm margin để nút không bị lệch */
+    display: flex; /* Đảm bảo phần tử có thể chiếm toàn bộ chiều rộng */
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    text-align: center;
+}
+
+.btn-card p {
+    margin: 0; /* Đảm bảo không có margin ảnh hưởng đến việc căn giữa */
+    flex-grow: 1; /* Đảm bảo thẻ p chiếm không gian còn lại giữa các phần tử */
+}
