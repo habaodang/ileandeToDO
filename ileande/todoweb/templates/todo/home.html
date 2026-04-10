@@ -1,10 +1,96 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
-<h1>Hello xin chao</h1>
-</body>
-</html>
+{% extends 'todo/base.html' %}
+{% load static %}
+{% block title %}
+    <title>Trang chủ | iLeandToDo</title>
+{% endblock %}
+{% block main-content %}
+    <div class="sidebar bg-light">
+        <ul class="nav nav-pills flex-column mb-auto">
+            <li class="nav-item">
+                <a href="#" class="nav-link active">
+                    🏠 Trang chủ
+                </a>
+            </li>
+            <li>
+                <a href="#" class="nav-link link-dark">
+                    🗓️ Lịch
+                </a>
+            </li>
+            <li>
+                <a href="#" class="nav-link link-dark">
+                    📊 Báo cáo
+                </a>
+            </li>
+            <li>
+                <a href="#" class="nav-link link-dark">
+                    🔔 Thông báo
+                </a>
+            </li>
+        </ul>
+        <hr>
+        <p>
+            Các không gian làm việc
+        </p>
+    </div>
+    <div class="container-main-board bg-light">
+        <div class="main-board">
+            <div class="d-flex justify-content-center">
+                <div>
+                    <h1>Bảng dự án công việc</h1>
+                    <p>Sắp xếp công việc và nâng cao năng suất làm việc</p>
+                </div>
+            </div>
+            <div class="list-container-board">
+                <a href="{% url 'YourBoard' %}" class="text-decoration-none text-dark">
+                    <div class="container-board">
+                        <img src="{% static 'todo/images/My dreams.jpg' %}" alt="">
+                        <p>Your board's name</p>
+                    </div>
+                </a>
+{#               <a href="{% url 'YourBoard' %}" class="text-decoration-none text-dark">#}
+{#                    <div class="container-board">#}
+{#                        <img src="{% static 'todo/images/My dreams.jpg' %}" alt="">#}
+{#                        <p>Your board's name</p>#}
+{#                    </div>#}
+{#                </a>#}
+{#                <a href="{% url 'YourBoard' %}" class="text-decoration-none text-dark">#}
+{#                    <div class="container-board">#}
+{#                        <img src="{% static 'todo/images/My dreams.jpg' %}" alt="">#}
+{#                        <p>Your board's name</p>#}
+{#                    </div>#}
+{#                </a>#}
+{#                <a href="{% url 'YourBoard' %}" class="text-decoration-none text-dark">#}
+{#                    <div class="container-board">#}
+{#                        <img src="{% static 'todo/images/My dreams.jpg' %}" alt="">#}
+{#                        <p>Your board's name</p>#}
+{#                    </div>#}
+{#                </a>#}
+{#                <a href="{% url 'YourBoard' %}" class="text-decoration-none text-dark">#}
+{#                    <div class="container-board">#}
+{#                        <img src="{% static 'todo/images/My dreams.jpg' %}" alt="">#}
+{#                        <p>Your board's name</p>#}
+{#                    </div>#}
+{#                </a>#}
+{#                <a href="{% url 'YourBoard' %}" class="text-decoration-none text-dark">#}
+{#                    <div class="container-board">#}
+{#                        <img src="{% static 'todo/images/My dreams.jpg' %}" alt="">#}
+{#                        <p>Your board's name</p>#}
+{#                    </div>#}
+{#                </a>#}
+{#                <a href="{% url 'YourBoard' %}" class="text-decoration-none text-dark">#}
+{#                    <div class="container-board">#}
+{#                        <img src="{% static 'todo/images/My dreams.jpg' %}" alt="">#}
+{#                        <p>Your board's name</p>#}
+{#                    </div>#}
+{#                </a>#}
+{#                <a href="{% url 'YourBoard' %}" class="text-decoration-none text-dark">#}
+{#                    <div class="container-board">#}
+{#                        <img src="{% static 'todo/images/My dreams.jpg' %}" alt="">#}
+{#                        <p>Your board's name</p>#}
+{#                    </div>#}
+{#                </a>#}
+
+            </div>
+        </div>
+    </div>
+{% endblock %}

@@ -1,0 +1,151 @@
+.header-board {
+    height: 70px;
+    width: 100%;
+    position: fixed;
+    top: 75px;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 30px;
+    align-items: center;
+    box-sizing: border-box;
+    background-color: rgb(33 110 86);
+}
+
+.header-board .left-header-board{
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    font-size: 21px;
+    height: 100%;
+}
+
+.header-board .right-header-board{
+    display: flex;
+    height: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.header-board .right-header-board .member-board{
+    display: flex;
+}
+
+.right-header-board .member-board img{
+    height: 50px;
+}
+
+.right-header-board .btn-share{
+    height: 40px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 20px;
+    background-color: #d6d6d6;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.right-header-board .btn-share p{
+    margin: 0; /* Đảm bảo không có margin ảnh hưởng đến việc căn giữa */
+    flex-grow: 1; /* Đảm bảo thẻ p chiếm không gian còn lại giữa các phần tử */
+}
+/*------------------------list card -----------*/
+
+
+.container-list-card {
+    display: flex;
+     flex-wrap: nowrap;
+    margin-top: 145px;
+    margin-bottom: 40px;
+    overflow-y: hidden;
+    overflow-x: scroll;
+    height: calc(100vh - 145px);
+     width: 100%;
+    padding-bottom: 10px;
+}
+
+.list-card {
+    background-color: rgb(241 242 244);
+    display: flex;
+    flex-direction: column;
+    max-height: 85%; /* Giới hạn chiều cao */
+    width: 280px;
+    min-width: 280px;
+    flex-shrink: 0;
+    border-radius: 15px;
+    margin: 20px;
+    overflow-y: hidden;
+    overflow-x: hidden;
+}
+
+.list-card .title-list-card {
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.list-card .title-list-card p {
+    margin: 0; /* Đảm bảo không có margin ảnh hưởng đến việc căn giữa */
+    flex-grow: 1; /* Đảm bảo thẻ p chiếm không gian còn lại giữa các phần tử */
+    font-weight: bold;
+}
+
+.list-card .container-child-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%; /* Đảm bảo container chiếm toàn bộ chiều cao còn lại */
+    overflow-x: auto;
+    scroll-behavior: smooth;
+}
+
+.list-card .container-child-card .child-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
+    margin: 10px 0;
+
+
+}
+
+.list-card .child-card .card {
+    background-color: #fff;
+    border-radius: 10px;
+    width: 95%;
+    padding: 10px;
+    box-sizing: border-box;
+    white-space: normal;
+}
+
+.container-list-card::-webkit-scrollbar {
+    height: 10px;
+}
+
+.container-list-card::-webkit-scrollbar-track {
+    background: #ccc;
+}
+
+.container-list-card::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+.btn-card {
+    width: 100%;
+    height: 50px;
+    margin: 10px 0; /* Giảm margin để nút không bị lệch */
+    display: flex; /* Đảm bảo phần tử có thể chiếm toàn bộ chiều rộng */
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    text-align: center;
+}
+
+.btn-card p {
+    margin: 0; /* Đảm bảo không có margin ảnh hưởng đến việc căn giữa */
+    flex-grow: 1; /* Đảm bảo thẻ p chiếm không gian còn lại giữa các phần tử */
+}
