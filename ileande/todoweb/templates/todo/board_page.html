@@ -2,368 +2,416 @@
 {% load static %}
 
 {% block title %}
-    <title>Your board</title>
+<title>Your board</title>
 {% endblock %}
 
 {% block main-content %}
-    <div class="header-board">
-        <div class="left-header-board">
-            <div class="name-board text-white">Name board</div>
+
+<div class="header-board">
+    <div class="left-header-board">
+        <div class="name-board text-white">Name board</div>
+    </div>
+    <div class="right-header-board">
+        <div class="member-board">
+            <img src="{% static 'todo/images/ileande-logo.png' %}" alt="">
         </div>
-        <div class="right-header-board">
-            <div class="member-board">
-                <img src="{% static 'todo/images/ileande-logo.png' %}" alt="" >
+        <a href="" class="btn-share text-decoration-none text-reset">
+            <img class="me-2" src="{% static 'todo/images/share.png' %}" alt="" height="20">
+            <p>Chia sẻ</p>
+        </a>
+    </div>
+</div>
+
+
+<div class="container-list-card">
+    <div class="list-card">
+        <div class="title-list-card ">
+            <p>Title card</p>
+            <button class="btn p-0 border-0 bg-transparent">
+                <img class="me-2" src="{% static 'todo/images/more.png' %}" alt="" height="20" width="20">
+            </button>
+        </div>
+        <div class="container-child-card">
+            <div class="child-card">
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1
+                    text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
+                    text-reset</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1
+                    text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
+                    text-reset</a>
             </div>
-            <a href="" class="btn-share text-decoration-none text-reset">
-                <img class="me-2" src="{% static 'todo/images/share.png' %}" alt="" height="20">
-                <p>Chia sẻ</p>
-            </a>
+        </div>
+        <a href="" class="btn-card text-decoration-none text-reset">
+            <img class="me-2" src="{% static 'todo/images/add.png' %}" alt="" height="20">
+            <p>Thêm thẻ</p>
+        </a>
+    </div>
+    <div class="list-card">
+        <div class="title-list-card ">
+            <p>Title card</p>
+            <button class="btn p-0 border-0 bg-transparent">
+                <img class="me-2" src="{% static 'todo/images/more.png' %}" alt="" height="20" width="20">
+            </button>
+        </div>
+        <div class="container-child-card">
+            <div class="child-card">
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1
+                    text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
+                    text-reset</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1
+                    text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
+                    text-reset</a>
+            </div>
+        </div>
+        <a href="" class="btn-card text-decoration-none text-reset">
+            <img class="me-2" src="{% static 'todo/images/add.png' %}" alt="" height="20">
+            <p>Thêm thẻ</p>
+        </a>
+    </div>
+    <div class="list-card">
+        <div class="title-list-card ">
+            <p>Title card</p>
+            <button class="btn p-0 border-0 bg-transparent">
+                <img class="me-2" src="{% static 'todo/images/more.png' %}" alt="" height="20" width="20">
+            </button>
+        </div>
+        <div class="container-child-card">
+            <div class="child-card">
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1
+                    text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
+                    text-reset</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1
+                    text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
+                    text-reset</a>
+            </div>
+        </div>
+        <a href="" class="btn-card text-decoration-none text-reset">
+            <img class="me-2" src="{% static 'todo/images/add.png' %}" alt="" height="20">
+            <p>Thêm thẻ</p>
+        </a>
+    </div>
+    <div class="list-card">
+        <div class="title-list-card ">
+            <p>Title card</p>
+            <button class="btn p-0 border-0 bg-transparent">
+                <img class="me-2" src="{% static 'todo/images/more.png' %}" alt="" height="20" width="20">
+            </button>
+        </div>
+        <div class="container-child-card">
+            <div class="child-card">
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1
+                    text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
+                    text-reset</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1
+                    text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
+                    text-reset</a>
+            </div>
+        </div>
+        <a href="" class="btn-card text-decoration-none text-reset">
+            <img class="me-2" src="{% static 'todo/images/add.png' %}" alt="" height="20">
+            <p>Thêm thẻ</p>
+        </a>
+    </div>
+    <div class="list-card">
+        <div class="title-list-card ">
+            <p>Title card</p>
+            <button class="btn p-0 border-0 bg-transparent">
+                <img class="me-2" src="{% static 'todo/images/more.png' %}" alt="" height="20" width="20">
+            </button>
+        </div>
+        <div class="container-child-card">
+            <div class="child-card">
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1
+                    text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
+                    text-reset</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1
+                    text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
+                    text-reset</a>
+            </div>
+        </div>
+        <a href="" class="btn-card text-decoration-none text-reset">
+            <img class="me-2" src="{% static 'todo/images/add.png' %}" alt="" height="20">
+            <p>Thêm thẻ</p>
+        </a>
+    </div>
+    <div class="list-card">
+        <div class="title-list-card ">
+            <p>Title card</p>
+            <button class="btn p-0 border-0 bg-transparent">
+                <img class="me-2" src="{% static 'todo/images/more.png' %}" alt="" height="20" width="20">
+            </button>
+        </div>
+        <div class="container-child-card">
+            <div class="child-card">
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1
+                    text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
+                    text-reset</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1
+                    text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
+                    text-reset</a>
+            </div>
+        </div>
+        <a href="" class="btn-card text-decoration-none text-reset">
+            <img class="me-2" src="{% static 'todo/images/add.png' %}" alt="" height="20">
+            <p>Thêm thẻ</p>
+        </a>
+    </div>
+    <div class="list-card">
+        <div class="title-list-card ">
+            <p>Title card</p>
+            <button class="btn p-0 border-0 bg-transparent">
+                <img class="me-2" src="{% static 'todo/images/more.png' %}" alt="" height="20" width="20">
+            </button>
+        </div>
+        <div class="container-child-card">
+            <div class="child-card">
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1
+                    text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
+                    text-reset</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1
+                    text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
+                    text-reset</a>
+            </div>
+        </div>
+        <a href="" class="btn-card text-decoration-none text-reset">
+            <img class="me-2" src="{% static 'todo/images/add.png' %}" alt="" height="20">
+            <p>Thêm thẻ</p>
+        </a>
+    </div>
+    <div class="list-card">
+        <div class="title-list-card ">
+            <p>Title card</p>
+            <button class="btn p-0 border-0 bg-transparent">
+                <img class="me-2" src="{% static 'todo/images/more.png' %}" alt="" height="20" width="20">
+            </button>
+        </div>
+        <div class="container-child-card">
+            <div class="child-card">
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1
+                    text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
+                    text-reset</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1
+                    text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
+                    text-reset</a>
+            </div>
+        </div>
+        <a href="" class="btn-card text-decoration-none text-reset">
+            <img class="me-2" src="{% static 'todo/images/add.png' %}" alt="" height="20">
+            <p>Thêm thẻ</p>
+        </a>
+    </div>
+    <div class="list-card">
+        <div class="title-list-card ">
+            <p>Title card</p>
+            <button class="btn p-0 border-0 bg-transparent">
+                <img class="me-2" src="{% static 'todo/images/more.png' %}" alt="" height="20" width="20">
+            </button>
+        </div>
+        <div class="container-child-card">
+            <div class="child-card">
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1
+                    text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
+                    text-reset</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1
+                    text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
+                    text-reset</a>
+            </div>
+        </div>
+        <a href="" class="btn-card text-decoration-none text-reset">
+            <img class="me-2" src="{% static 'todo/images/add.png' %}" alt="" height="20">
+            <p>Thêm thẻ</p>
+        </a>
+    </div>
+    <div class="list-card">
+        <div class="title-list-card ">
+            <p>Title card</p>
+            <button class="btn p-0 border-0 bg-transparent">
+                <img class="me-2" src="{% static 'todo/images/more.png' %}" alt="" height="20" width="20">
+            </button>
+        </div>
+        <div class="container-child-card">
+            <div class="child-card">
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1
+                    text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
+                    text-reset</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1
+                    text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
+                    text-reset</a>
+            </div>
+        </div>
+        <a href="" class="btn-card text-decoration-none text-reset">
+            <img class="me-2" src="{% static 'todo/images/add.png' %}" alt="" height="20">
+            <p>Thêm thẻ</p>
+        </a>
+    </div>
+    <div class="list-card">
+        <div class="title-list-card ">
+            <p>Title card</p>
+            <button class="btn p-0 border-0 bg-transparent">
+                <img class="me-2" src="{% static 'todo/images/more.png' %}" alt="" height="20" width="20">
+            </button>
+        </div>
+        <div class="container-child-card">
+            <div class="child-card">
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1
+                    text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
+                    text-reset</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1</a>
+                <a class="text-decoration-none text-reset card" href="">card 1
+                    text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
+                    text-reset</a>
+            </div>
+        </div>
+        <a href="" class="btn-card text-decoration-none text-reset">
+            <img class="me-2" src="{% static 'todo/images/close.png' %}" alt="" height="20">
+            <p>Thêm thẻ</p>
+        </a>
+    </div>
+</div>
+<div class="overlay-task-container">
+    <div class="task-container">
+        <div class="task-header">
+            <div class="task-title">Board name</div>
+            <div class="task-btn">
+                <button>
+                    <img class="me-2" src="{% static 'todo/images/add.png' %}" alt="" height="20">
+                </button>
+            </div>
+        </div>
+        <div class="task-detail">
+            <div class="task-content">
+                <div class="task-name">Kéo dữ liệu bảng orders (Lọc ra CHỈ NHỮNG ĐƠN HÀNG của User ID đang đăng nhập)
+                    hiển thị lên Màn hình Lịch sử mua hàng</div>
+                <div class="task-feature"></div>
+                <div class="task-member">
+                    <div class="member title-task-member">
+                        <p>Thành viên</p>
+                        <img class="me-2" src="{% static 'todo/images/ileande-logo.png' %}" alt="" height="20">
+                    </div>
+                    <div class="deadline title-task-member">
+                    <p>Ngày hết hạn</p>
+                    </div>
+                </div>
+                <div class="task-des">
+                    <h6>Mô tả</h6>
+                    <textarea name="" id="" placeholder="Thêm mô tả chi tiết hơn..."></textarea>
+                </div>
+            </div>
+            <div class="task-comment">
+                <div class="title-comment">Nhận xét và hoạt động</div>
+                <div class="input-comment">
+                    <textarea name="" id="" placeholder="Viết bình luận..."></textarea>
+                </div>
+                <div class="content-comment">
+                    <div class="comment">
+                        <img src="{% static 'todo/images/ileande-logo.png' %}" alt="" height="60">
+                        <div class="commet-detal ">
+                            <div><b>Người dùng</b> đã thêm bình luận này</div>
+                        <p>7:00 1 thg 1, 2026</p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
-
-
-    <div class="container-list-card">
-        <div class="list-card">
-            <div class="title-list-card ">
-                <p>Title card</p>
-                <button class="btn p-0 border-0 bg-transparent">
-                    <img class="me-2" src="{% static 'todo/images/more.png' %}" alt="" height="20" width="20">
-                </button>
-            </div>
-            <div class="container-child-card">
-                <div class="child-card">
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1
-                        text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
-                        text-reset</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1
-                        text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
-                        text-reset</a>
-                </div>
-            </div>
-            <a href="" class="btn-card text-decoration-none text-reset">
-                <img class="me-2" src="{% static 'todo/images/add.png' %}" alt="" height="20">
-                <p>Thêm thẻ</p>
-            </a>
-        </div>
-        <div class="list-card">
-            <div class="title-list-card ">
-                <p>Title card</p>
-                <button class="btn p-0 border-0 bg-transparent">
-                    <img class="me-2" src="{% static 'todo/images/more.png' %}" alt="" height="20" width="20">
-                </button>
-            </div>
-            <div class="container-child-card">
-                <div class="child-card">
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1
-                        text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
-                        text-reset</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1
-                        text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
-                        text-reset</a>
-                </div>
-            </div>
-            <a href="" class="btn-card text-decoration-none text-reset">
-                <img class="me-2" src="{% static 'todo/images/add.png' %}" alt="" height="20">
-                <p>Thêm thẻ</p>
-            </a>
-        </div>
-        <div class="list-card">
-            <div class="title-list-card ">
-                <p>Title card</p>
-                <button class="btn p-0 border-0 bg-transparent">
-                    <img class="me-2" src="{% static 'todo/images/more.png' %}" alt="" height="20" width="20">
-                </button>
-            </div>
-            <div class="container-child-card">
-                <div class="child-card">
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1
-                        text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
-                        text-reset</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1
-                        text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
-                        text-reset</a>
-                </div>
-            </div>
-            <a href="" class="btn-card text-decoration-none text-reset">
-                <img class="me-2" src="{% static 'todo/images/add.png' %}" alt="" height="20">
-                <p>Thêm thẻ</p>
-            </a>
-        </div>
-        <div class="list-card">
-            <div class="title-list-card ">
-                <p>Title card</p>
-                <button class="btn p-0 border-0 bg-transparent">
-                    <img class="me-2" src="{% static 'todo/images/more.png' %}" alt="" height="20" width="20">
-                </button>
-            </div>
-            <div class="container-child-card">
-                <div class="child-card">
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1
-                        text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
-                        text-reset</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1
-                        text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
-                        text-reset</a>
-                </div>
-            </div>
-            <a href="" class="btn-card text-decoration-none text-reset">
-                <img class="me-2" src="{% static 'todo/images/add.png' %}" alt="" height="20">
-                <p>Thêm thẻ</p>
-            </a>
-        </div>
-        <div class="list-card">
-            <div class="title-list-card ">
-                <p>Title card</p>
-                <button class="btn p-0 border-0 bg-transparent">
-                    <img class="me-2" src="{% static 'todo/images/more.png' %}" alt="" height="20" width="20">
-                </button>
-            </div>
-            <div class="container-child-card">
-                <div class="child-card">
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1
-                        text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
-                        text-reset</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1
-                        text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
-                        text-reset</a>
-                </div>
-            </div>
-            <a href="" class="btn-card text-decoration-none text-reset">
-                <img class="me-2" src="{% static 'todo/images/add.png' %}" alt="" height="20">
-                <p>Thêm thẻ</p>
-            </a>
-        </div>
-        <div class="list-card">
-            <div class="title-list-card ">
-                <p>Title card</p>
-                <button class="btn p-0 border-0 bg-transparent">
-                    <img class="me-2" src="{% static 'todo/images/more.png' %}" alt="" height="20" width="20">
-                </button>
-            </div>
-            <div class="container-child-card">
-                <div class="child-card">
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1
-                        text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
-                        text-reset</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1
-                        text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
-                        text-reset</a>
-                </div>
-            </div>
-            <a href="" class="btn-card text-decoration-none text-reset">
-                <img class="me-2" src="{% static 'todo/images/add.png' %}" alt="" height="20">
-                <p>Thêm thẻ</p>
-            </a>
-        </div>
-        <div class="list-card">
-            <div class="title-list-card ">
-                <p>Title card</p>
-                <button class="btn p-0 border-0 bg-transparent">
-                    <img class="me-2" src="{% static 'todo/images/more.png' %}" alt="" height="20" width="20">
-                </button>
-            </div>
-            <div class="container-child-card">
-                <div class="child-card">
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1
-                        text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
-                        text-reset</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1
-                        text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
-                        text-reset</a>
-                </div>
-            </div>
-            <a href="" class="btn-card text-decoration-none text-reset">
-                <img class="me-2" src="{% static 'todo/images/add.png' %}" alt="" height="20">
-                <p>Thêm thẻ</p>
-            </a>
-        </div>
-        <div class="list-card">
-            <div class="title-list-card ">
-                <p>Title card</p>
-                <button class="btn p-0 border-0 bg-transparent">
-                    <img class="me-2" src="{% static 'todo/images/more.png' %}" alt="" height="20" width="20">
-                </button>
-            </div>
-            <div class="container-child-card">
-                <div class="child-card">
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1
-                        text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
-                        text-reset</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1
-                        text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
-                        text-reset</a>
-                </div>
-            </div>
-            <a href="" class="btn-card text-decoration-none text-reset">
-                <img class="me-2" src="{% static 'todo/images/add.png' %}" alt="" height="20">
-                <p>Thêm thẻ</p>
-            </a>
-        </div>
-        <div class="list-card">
-            <div class="title-list-card ">
-                <p>Title card</p>
-                <button class="btn p-0 border-0 bg-transparent">
-                    <img class="me-2" src="{% static 'todo/images/more.png' %}" alt="" height="20" width="20">
-                </button>
-            </div>
-            <div class="container-child-card">
-                <div class="child-card">
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1
-                        text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
-                        text-reset</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1
-                        text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
-                        text-reset</a>
-                </div>
-            </div>
-            <a href="" class="btn-card text-decoration-none text-reset">
-                <img class="me-2" src="{% static 'todo/images/add.png' %}" alt="" height="20">
-                <p>Thêm thẻ</p>
-            </a>
-        </div>
-        <div class="list-card">
-            <div class="title-list-card ">
-                <p>Title card</p>
-                <button class="btn p-0 border-0 bg-transparent">
-                    <img class="me-2" src="{% static 'todo/images/more.png' %}" alt="" height="20" width="20">
-                </button>
-            </div>
-            <div class="container-child-card">
-                <div class="child-card">
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1
-                        text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
-                        text-reset</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1
-                        text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
-                        text-reset</a>
-                </div>
-            </div>
-            <a href="" class="btn-card text-decoration-none text-reset">
-                <img class="me-2" src="{% static 'todo/images/add.png' %}" alt="" height="20">
-                <p>Thêm thẻ</p>
-            </a>
-        </div>
-        <div class="list-card">
-            <div class="title-list-card ">
-                <p>Title card</p>
-                <button class="btn p-0 border-0 bg-transparent">
-                    <img class="me-2" src="{% static 'todo/images/more.png' %}" alt="" height="20" width="20">
-                </button>
-            </div>
-            <div class="container-child-card">
-                <div class="child-card">
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1
-                        text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
-                        text-reset</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1</a>
-                    <a class="text-decoration-none text-reset card" href="">card 1
-                        text-decoration-none text-reset text-decoration-none text-reset text-decoration-none
-                        text-reset</a>
-                </div>
-            </div>
-            <a href="" class="btn-card text-decoration-none text-reset">
-                <img class="me-2" src="{% static 'todo/images/add.png' %}" alt="" height="20">
-                <p>Thêm thẻ</p>
-            </a>
-        </div>
-    </div>
-
+</div>
 {% endblock %}
